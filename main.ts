@@ -27,7 +27,9 @@ function checkExcuse(text: string): void {
   // Exactly one sentence: a single terminal punctuation mark, at the end.
   const terminators = text.match(/[.!?]/g) ?? [];
   if (terminators.length !== 1 || !/[.!?]$/.test(text)) {
-    throw new Error("excuse must be exactly one sentence");
+    throw new Error(
+      `excuse must be exactly one sentence ending in . ! or ? (found ${terminators.length} terminal mark(s))`,
+    );
   }
   if (text.length > CHAR_LIMIT) {
     throw new Error(`excuse is ${text.length} chars, limit is ${CHAR_LIMIT}`);
