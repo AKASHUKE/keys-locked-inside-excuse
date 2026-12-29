@@ -41,4 +41,6 @@ mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), EXCUSE + "\n", "utf8");
 
 console.log(EXCUSE);
-console.log(`${EXCUSE.length}/${CHAR_LIMIT} characters`);
+console.log(
+  `${EXCUSE.length}/${CHAR_LIMIT} characters (${CHAR_LIMIT - EXCUSE.length} to spare)`,
+);

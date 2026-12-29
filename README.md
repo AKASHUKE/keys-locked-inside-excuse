@@ -11,12 +11,31 @@ inside while you are stuck outside — 154/200 characters.
 
 ## Craft note
 
-The excuse is built in three beats. First, good intentions: the bowl by the
-door is exactly where responsible keys wait. Second, a small domestic
-temptation: the coat pocket was warm, and who among us has resisted that?
-Third, blame quietly shifted to the deadbolt, which supposedly clicked
-itself. It lands on the shared fiction that any of this was a plan — an
-accusation the keys make against both parties equally.
+The excuse runs on three beats, and each beat lowers the keys' dignity a
+little further, which is exactly where the comedy lives.
+
+Beat one is pure good intention: the bowl by the door. That bowl is the
+most responsible object in any hallway — it exists so keys have a home, and
+the keys know it. Opening there lets them sound like a diligent employee
+reciting their job description before explaining why the job went sideways.
+
+Beat two is the temptation, and it is deliberately tiny. Not a grand
+adventure, not a rebellion — a warm coat pocket. Giving the keys a body
+that can feel warmth turns them from metal you misplaced into a small
+creature that made a comfort decision, the way a cat chooses the one sunlit
+patch of floor. The smaller the temptation, the funnier the surrender.
+
+Beat three is the blame shift: the deadbolt "clicked itself." Nobody
+clicked it, apparently; it acted alone, and the keys are merely reporting
+this. That is the most human move in the sentence — when the story gets
+uncomfortable, a third party quietly appears to absorb the fault.
+
+Then the landing refuses to let either side win. "We're both pretending
+this was my plan" splits the embarrassment evenly: the keys admit nothing,
+but they also accuse you of colluding in the fiction. You are not the
+victim of the lockout; you are a co-author of the excuse. That shared
+pretence is what makes it feel like a relationship rather than a mishap —
+the keys are not sorry, and somehow you are both in on it.
 
 ## Run
 
@@ -31,3 +50,9 @@ It then writes the sentence to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (default `/output/entry.txt`) and prints the sentence plus its character
 count to stdout, so a failing check never leaves a stale entry file behind
 as if it were valid.
+
+## Why it lands
+
+It works because the keys never actually apologise — they narrate, deflect,
+and then invite you into the cover story, so the laugh comes from
+recognising your own excuse-making in a voice made of brass and teeth.
